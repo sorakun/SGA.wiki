@@ -35,6 +35,18 @@ int main(int argc, char *argv[])
 	g1->calculatePageRank();
 }
 ```
+PageRank output:
+
+```
+        Node 0:         0.15
+        Node 1:         0.21375
+        Node 2:         0.240844
+        Node 3:         0.21375
+        Node 4:         0.422531
+
+
+        Total PR: 1.24088
+```
 
 Created Dot file:
 ```dot
