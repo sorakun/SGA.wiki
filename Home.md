@@ -67,7 +67,8 @@ Which produces:
 
 ![Awesome graph is awesome](http://sora.eliteheberg.fr/uploads/plot.png)
 
-
+### Other screenshots:
+![](http://sora.eliteheberg.fr/uploads/graph.png)
 ### Documentation:
 * Creating Graph, nodes and edges
 * Features
